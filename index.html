@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mabuhay Boarding House management system - browse rooms, reserve online, and manage rent."
+    />
+    <meta name="theme-color" content="#17332a" />
+    <title>Mabuhay Boarding House</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="assets/css/app.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="flex min-h-screen items-center justify-center bg-slate-100">
+        <div class="flex flex-col items-center gap-3 text-slate-500">
+          <div class="h-9 w-9 animate-spin rounded-full border-2 border-slate-300 border-t-teal-600"></div>
+          <p class="text-sm font-medium">Loading boarding house system...</p>
+        </div>
+      </div>
+    </div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+    <div id="modal-root"></div>
+
+    <script defer src="js/utils.js"></script>
+    <script defer src="js/icons.js"></script>
+    <script defer src="js/db.js"></script>
+    <script defer src="js/api.js"></script>
+    <script defer src="js/ui.js"></script>
+    <script defer src="js/pages/public.js"></script>
+    <script defer src="js/pages/auth.js"></script>
+    <script defer src="js/pages/tenant.js"></script>
+    <script defer src="js/pages/admin.js"></script>
+    <script defer src="js/app.js"></script>
+  </body>
+</html>
